@@ -38,4 +38,4 @@ This project is a high-throughput, Graph Neural Network (GNN)-based molecular pr
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-   cd your-repo-name
+   cd TR-034-Team-Turbo1
